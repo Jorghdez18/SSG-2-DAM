@@ -24,3 +24,5 @@
 * Todas las inspecciones en Odoo se realizaron sin guardar modificaciones en registros ni modelos.
 * Todas las consultas de exploración y verificación en PostgreSQL emplearon exclusivamente sentencias `SELECT` y comandos de lectura (`\l`, `\dt`, `\dv`).
 * Antes de ejecutar `CREATE VIEW`, se comprobó la inexistencia de `vista_productos_retrobyte` para evitar colisiones o sobrescrituras en el esquema `public`.
+
+---
